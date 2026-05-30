@@ -28,3 +28,15 @@ OSF: https://osf.io/67ng8/
 
 This paper reanalyzes the publicly available data from Walasek and Stewart
 (2015); no new participants were collected. No personal identifiers are included.
+
+## Citation
+
+To cite this work, please cite the published article (see [`CITATION.cff`](CITATION.cff) for machine-readable metadata):
+
+> André, Q., & de Langhe, B. (2020). No Evidence for Loss Aversion Disappearance and Reversal in Walasek and Stewart (2015). *Journal of Experimental Psychology: General*. https://doi.org/10.1037/xge0001052
+
+## License
+
+- Original **code** by the authors is released under the [MIT License](LICENSE).
+- Original **text and figures** are released under [CC-BY-4.0](LICENSE-CC-BY-4.0.txt).
+- The **Walasek & Stewart (2015)** data in `Original Data/` remains under its original license and terms.

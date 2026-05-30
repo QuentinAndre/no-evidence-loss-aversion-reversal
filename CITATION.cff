@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the published article below."
+title: "No Evidence for Loss Aversion Disappearance and Reversal in Walasek and Stewart (2015)"
+type: dataset
+authors:
+  - given-names: Quentin
+    family-names: André
+  - given-names: Bart
+    name-particle: de
+    family-names: Langhe
+repository-code: "https://github.com/QuentinAndre/no-evidence-loss-aversion-reversal"
+url: "https://quentinandre.net/publications/reanalysis-ws/"
+license:
+  - MIT
+  - CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "No Evidence for Loss Aversion Disappearance and Reversal in Walasek and Stewart (2015)"
+  authors:
+    - given-names: Quentin
+      family-names: André
+    - given-names: Bart
+      name-particle: de
+      family-names: Langhe
+  journal: "Journal of Experimental Psychology: General"
+  year: 2020
+  doi: "10.1037/xge0001052"
